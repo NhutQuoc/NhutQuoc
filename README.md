@@ -7,7 +7,7 @@ Repo gợi ý: NhutQuoc/NhutQuoc
 
 # 👨‍💻 Nhựt Quốc
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&center=true&vCenter=true&width=600&lines=Computer+Networking+Student+%40+UIT;IoT+%7C+DevOps+%7C+Cybersecurity;Building+personal+projects+with+code+%26+curiosity" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&center=true&vCenter=true&width=720&height=60&lines=Computer+Networking+Student+%40+UIT;IoT+%7C+DevOps+%7C+Cybersecurity;Building+projects+with+code+%26+curiosity" alt="Typing SVG" />
 
 <br/>
 
